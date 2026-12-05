@@ -24,4 +24,4 @@ Ce portfolio reflète une double signature : l'énergie du design contemporain e
 💌 Collaborons
 Une marque à faire rayonner, une campagne à orchestrer, un événement à habiller ou une histoire à mettre en images ?
 Transformons l'idée en impact.
-Souhaites-tu que j'adapte ce README dans un style encore plus minimaliste, corporate/B2B, ou bilingue (FR/EN) ?
+
